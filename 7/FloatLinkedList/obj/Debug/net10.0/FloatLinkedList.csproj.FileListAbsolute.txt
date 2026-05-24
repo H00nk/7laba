@@ -1,0 +1,11 @@
+/Users/programmer/Documents/вчення/7/FloatLinkedList/bin/Debug/net10.0/FloatLinkedList.deps.json
+/Users/programmer/Documents/вчення/7/FloatLinkedList/bin/Debug/net10.0/FloatLinkedList.dll
+/Users/programmer/Documents/вчення/7/FloatLinkedList/bin/Debug/net10.0/FloatLinkedList.pdb
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.AssemblyInfoInputs.cache
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.AssemblyInfo.cs
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.csproj.CoreCompileInputs.cache
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.dll
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/refint/FloatLinkedList.dll
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/FloatLinkedList.pdb
+/Users/programmer/Documents/вчення/7/FloatLinkedList/obj/Debug/net10.0/ref/FloatLinkedList.dll
